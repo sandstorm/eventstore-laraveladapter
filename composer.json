@@ -6,7 +6,7 @@
     "require": {
         "php": "^8.1",
         "neos/eventstore": "^1",
-        "illuminate/database": "^11",
+        "illuminate/database": "^11 || ^12",
         "webmozart/assert": "^1.10",
         "psr/clock": "^1"
     },
